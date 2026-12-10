@@ -1,2 +1,51 @@
-# ai-env-toolbox-releases
-AI Env Toolbox official releases &amp; auto-updater distribution
+# Claude 无敌环境（AI Env Toolbox）— 官方下载与小白使用说明
+
+> **内置代理内核，无需另装 Clash**。专为 **Claude / Claude Code / ChatGPT / Codex / Gemini / Antigravity** 打造的独立网络分流与防封隔离工作台，支持**应用内自动热更新**。
+
+---
+
+## 一、下载与安装
+
+前往 **[Releases 最新版本页](https://github.com/jasonmuxuan/ai-env-toolbox-releases/releases/latest)** 下载对应系统安装包：
+
+| 系统 | 下载文件 | 安装说明 |
+| :--- | :--- | :--- |
+| **Windows (x64)** | [AI-Env-Toolbox-windows-x64-setup.exe](https://github.com/jasonmuxuan/ai-env-toolbox-releases/releases/download/v1.7.11/AI-Env-Toolbox-windows-x64-setup.exe) | 双击运行安装程序，按提示下一步完成安装即可。 |
+| **macOS (M 系列芯片)** | [AI-Env-Toolbox-macos-arm64.zip](https://github.com/jasonmuxuan/ai-env-toolbox-releases/releases/download/v1.7.11/AI-Env-Toolbox-macos-arm64.zip) | 解压后将 `AI Env Toolbox.app` 拖入「应用程序」；若提示无法验证开发者，在「系统设置 → 隐私与安全性」点击「仍要打开」。 |
+
+> 完整图文交互版说明书可在 Release 附件中下载 `Toolbox-新手使用说明书.html` 用浏览器打开查看。
+
+---
+
+## 二、小白首次使用 4 步上手
+
+打开软件后，按左侧菜单从上到下跟着点这 4 步：
+
+### 第 1 步：导入你的机场/住宅订阅
+1. 点击左侧菜单 **「节点与订阅」**。
+2. 找到 **「多订阅管理」**，输入一个订阅名称，粘贴你的订阅链接（或 Clash 配置）。
+3. 点击 **「新增并预览」** → 看到支持的节点数量后，点击 **「确认新增到节点库」**。
+
+### 第 2 步：测速并设一个默认节点
+1. 在节点列表点击 **「一键全部测速」**（或对单个节点测速）。
+2. 挑一个延迟低、绿色的可用节点，点击 **「设为默认」**。
+
+### 第 3 步：一键连接内置网络
+1. 点击左侧菜单 **「网络总览」**。
+2. 首次使用保持默认的 **「系统代理（默认）」** 和 **「规则分流」** 即可（暂不需要开启 TUN）。
+3. 点击 **「一键连接」**，等待状态变为 **「已连接」**。
+
+### 第 4 步：给 Claude / AI 工具指定专属线路
+1. 点击左侧菜单 **「AI 客户端分流」**。
+2. 找到你要用的工具（如 **Claude / Claude Code / ChatGPT / Codex / Gemini / Antigravity**），在右侧下拉框为它指定稳定节点（推荐为 Claude 绑定静态住宅 IP 节点）。
+   - 想让同一家公司的所有工具走同一条线，可点 **「整家 … 统一应用」**。
+3. 点击 **「一键检测全部」**，看到绿色通过后即可打开对应 AI 工具正常使用。
+
+---
+
+## 三、常用进阶功能（按需使用）
+
+* **独立工作区（防关联多开）**：在 **「独立工作区」** 点击「创建窗口」→ 绑定专属节点并点「测试代理」→ 选择平台模板后「创建并打开」，即可开出独立隔离的浏览器环境，互不串号。
+* **账号快切**：支持保存和一键切换不同账号的登录状态（CLI 快照与浏览器会话互相独立）。
+* **网络不通排查**：点 **「诊断与保护」→「一键全面体检」**，可快速查看当前出口 IP、AI 端点连通性与内核日志。
+* **合盖休眠不断连 & 自动更新**：`v1.7.11` 已支持电脑合盖唤醒后自动检测并重连；后续新版本可在软件 **「设置」** 页直接点击检查更新并一键安装。
